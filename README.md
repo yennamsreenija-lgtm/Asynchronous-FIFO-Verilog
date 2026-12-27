@@ -6,19 +6,22 @@ This project implements an Asynchronous First-In First-Out (FIFO) memory using V
 
 An asynchronous FIFO is used to transfer data between two independent clock domains. It allows data to be written using one clock and read using another clock.
 
-2. Design Specifications
+ 2. Design Specifications
 
-Parameter| Specification
-FIFO Type| Asynchronous FIFO
-Data Width| 8 bits
-Memory Locations| 16
-Write Clock| 10 ns period
-Read Clock| 16 ns period
-Pointer Width| 5 bits
-HDL| Verilog
-Simulation Tool| Xilinx Vivado 2022.2
+| Parameter | Specification |
+| :--- | :--- |
+| **FIFO Type** | Asynchronous FIFO |
+| **Data Width** | 8 bits |
+| **Memory Locations** | 16 |
+| **Write Clock** | 10 ns period |
+| **Read Clock** | 16 ns period |
+| **Pointer Width** | 5 bits |
+| **HDL** | Verilog |
+| **Simulation Tool** | Xilinx Vivado 2022.2 |
 
-3. Key Features
+
+
+4. Key Features
 
 - Independent write and read clocks.
 - Binary write and read pointers.
